@@ -1,0 +1,49 @@
+# Unity 6 generated folders
+unity/MeridianoCero/[Ll]ibrary/
+unity/MeridianoCero/[Tt]emp/
+unity/MeridianoCero/[Oo]bj/
+unity/MeridianoCero/[Bb]uild/
+unity/MeridianoCero/[Bb]uilds/
+unity/MeridianoCero/[Ll]ogs/
+unity/MeridianoCero/[Uu]ser[Ss]ettings/
+unity/MeridianoCero/[Mm]emoryCaptures/
+unity/MeridianoCero/[Rr]ecordings/
+unity/MeridianoCero/Assets/AssetStoreTools*
+
+# Visual Studio / Rider / VS Code
+.vs/
+.idea/
+.vscode/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Crash / profiler / packages cache
+sysinfo.txt
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashreports/
+
+# Blender backups
+*.blend1
+*.blend2
+
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+__pycache__/
+*.pyc
